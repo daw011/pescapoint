@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1d2a22">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='12' fill='%23e0702a'/%3E%3Cpath d='M8 21c5-6 13-7 19-1l6-4v10l-6-4c-6 6-14 5-19-1Z' fill='%23f3ead7' stroke='%230b0d08' stroke-width='1.6'/%3E%3Ccircle cx='14' cy='20' r='1.8' fill='%230b0d08'/%3E%3C/svg%3E">
+<title>Avvertenze — PescaPoint</title>
+<style>
+  :root { color-scheme: light; --bg: #f3ead7; --card: #fff; --ink: #141a12; --muted: #5a5a42; --pink: #e0702a; --pink-ink: #a84a16; --gold: #d9b45a; --aqua: #a8c28a; --outline: #0b0d08; --px: max(5vw, 20px);
+    --sans: "Segoe UI Variable Display", "Segoe UI Variable", "SF Pro Display", -apple-system, system-ui, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Consolas, monospace;
+    --jp: "Yu Gothic UI", "Yu Gothic", "Hiragino Sans", "Noto Sans JP", "Noto Sans CJK JP", Meiryo, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(#141a120f 1px, transparent 1.5px) 0 0 / 22px 22px, var(--bg); color: var(--ink); font: 400 1.05rem/1.65 var(--sans); }
+  a { color: var(--pink-ink); text-underline-offset: .25em; }
+  :focus-visible { outline: 2px solid var(--pink-ink); outline-offset: 3px; }
+  header { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 1.2rem; padding: 1.1rem var(--px) 3.4rem; background: repeating-conic-gradient(from 0deg at 85% 120%, #ffffff10 0 2deg, transparent 2deg 6deg), linear-gradient(170deg, #1d2a22, #4f5e3e 40%, #b08a4a 75%, #e0a050); border-bottom: 3px solid var(--outline); }
+  header::after { content: "釣りの約束"; position: absolute; right: var(--px); bottom: .7rem; font: 800 .95rem/1 var(--jp); letter-spacing: .35em; color: var(--gold); pointer-events: none; }
+  .brand { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: .3rem .9rem .3rem .35rem; border: 2px solid var(--outline); border-radius: 100vw; background: var(--bg); color: var(--ink); font-weight: 700; letter-spacing: -.02em; text-decoration: none; box-shadow: 3px 3px 0 var(--outline); }
+  .brand svg { width: 2.1rem; height: 2.1rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .35rem; }
+  nav a { display: inline-flex; align-items: center; min-height: 40px; padding: .3rem .9rem; border: 2px solid transparent; border-radius: 100vw; color: #f3ead7; font: 600 .76rem/1 var(--mono); letter-spacing: .05em; text-transform: uppercase; text-decoration: none; transition: background .25s, color .25s; }
+  nav a:hover { background: #ffffff26; }
+  nav a[aria-current="page"] { border-color: var(--outline); background: var(--gold); color: var(--outline); box-shadow: 3px 3px 0 var(--outline); }
+  main { position: relative; width: min(54rem, calc(100% - 2 * var(--px))); margin: -1.8rem auto clamp(3rem, 8vw, 6rem); padding: clamp(1.4rem, 5vw, 3.2rem); border: 3px solid var(--outline); border-radius: 22px; background: var(--card); box-shadow: 9px 9px 0 var(--pink); }
+  h1, h2 { letter-spacing: -.035em; text-wrap: balance; }
+  h1 { margin: 0 0 1.4rem; font-size: clamp(2.3rem, 6.5vw, 4.6rem); font-weight: 800; font-style: italic; line-height: 1; text-shadow: .05em .05em 0 var(--gold); }
+  h2 { margin: 2.6rem 0 .6rem; padding-top: 1.1rem; border-top: 2px dashed #141a1240; font-size: clamp(1.35rem, 2.6vw, 1.85rem); font-weight: 800; line-height: 1.15; }
+  h2::before { content: "✦ "; color: var(--pink); }
+  p, li { color: #2e3326; }
+  ul { padding-left: 1.2rem; }
+  li { margin-block: .55rem; }
+  li::marker { color: var(--pink); }
+  footer { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 46px; padding: 1.6rem var(--px) 2.4rem; background: #0f140d; color: #b0aa90; font-size: .93rem; }
+  footer::before { content: ""; position: absolute; left: 0; right: 0; top: -45px; height: 46px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='46' viewBox='0 0 240 46'%3E%3Cpath d='M0 26c30 0 30-16 60-16s30 16 60 16 30-16 60-16 30 16 60 16v20H0Z' fill='%230f140d'/%3E%3C/svg%3E") repeat-x 0 0 / 240px 46px; }
+  footer a { color: #f3ead7; }
+  footer a:hover { color: var(--gold); }
+  @media (max-width: 40rem) { header::after { display: none; } header { padding-bottom: 2.8rem; } }
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="sito.html"><svg viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b45a"/><stop offset="1" stop-color="#e0702a"/></linearGradient></defs><rect width="42" height="42" rx="21" fill="url(#lg)"/><path d="M8 21c5-6 13-7 19-1l6-4v10l-6-4c-6 6-14 5-19-1Z" fill="#f3ead7" stroke="#0b0d08" stroke-width="1.6" stroke-linejoin="round"/><circle cx="14" cy="20" r="1.8" fill="#0b0d08"/><circle cx="13.5" cy="19.4" r=".6" fill="#fff"/></svg>PescaPoint</a>
+<nav aria-label="Informazioni legali"><a href="privacy.html">Privacy</a><a href="termini.html">Termini</a><a href="avvertenze.html" aria-current="page">Avvertenze</a><a href="crediti.html">Crediti</a><a href="elimina-account.html">Elimina account</a></nav>
+</header>
+<main>
+<h1>Avvertenze</h1>
+<p>PescaPoint è uno strumento di aiuto per la pesca sportiva. Le informazioni nell'app sono indicative: usale con buon senso e verifica sempre le fonti ufficiali.</p>
+<h2>Regolamenti di pesca</h2>
+<ul>
+<li>Zone, regole, misure minime, periodi di divieto e licenze cambiano con le delibere regionali. I riassunti nell'app possono non essere aggiornati.</li>
+<li>Prima di pescare verifica sempre il regolamento ufficiale della Regione e la segnaletica sul posto.</li>
+<li>Le posizioni delle zone di pesca sono indicative e non segnano i confini esatti dei tratti.</li>
+</ul>
+<h2>Profondità e batimetria</h2>
+<ul>
+<li>Le profondità mostrate non sono valide per la navigazione e non sostituiscono le carte nautiche ufficiali.</li>
+<li>Le isobate del Lago Trasimeno sono riferite allo zero idrometrico: la profondità reale cambia con il livello del lago. Il dato della Regione è segnato come provvisorio.</li>
+</ul>
+<h2>GPS, bussola e allarme àncora</h2>
+<ul>
+<li>La precisione di GPS, bussola, Camera boa e ricevitori esterni dipende dal telefono, dal cielo libero e dall'ambiente: la posizione può avere errori di diversi metri.</li>
+<li>La traccia di traina e l'allarme àncora possono fermarsi se il telefono si scarica, perde il segnale o chiude l'app per risparmiare batteria. Non affidarti solo a loro per la sicurezza in barca.</li>
+</ul>
+<h2>Meteo</h2>
+<ul>
+<li>Previsioni, radar e consigli legati al meteo sono indicativi e possono essere sbagliati.</li>
+<li>In caso di temporali, vento forte o piene dei fiumi, non andare a pesca. Segui sempre le allerte della Protezione Civile.</li>
+</ul>
+<h2>Laghetti, acque e consigli</h2>
+<ul>
+<li>Orari, prezzi, specie e contatti dei laghetti possono cambiare: chiama il gestore prima di andare.</li>
+<li>Le schede di fiumi e laghi e i consigli di pesca sono scritti da noi e sono indicativi.</li>
+<li>Rispetta le proprietà private, l'ambiente e le altre persone. L'accesso a un luogo mostrato sulla mappa non è garantito.</li>
+</ul>
+<h2>Assistente di pesca (AI)</h2>
+<ul>
+<li>Le risposte dell'assistente sono generate da un'intelligenza artificiale (online, tramite Cloudflare Workers AI, oppure sul telefono). Possono essere sbagliate, incomplete o inventate, anche quando sembrano sicure.</li>
+<li>L'assistente usa le schede e i riassunti dell'app, che sono indicativi. Per divieti, misure minime, numero di capi, permessi e licenze fa fede solo il regolamento ufficiale.</li>
+<li>Non seguire consigli dell'assistente che mettono a rischio te, gli altri o l'ambiente. Se una risposta è sbagliata o inappropriata, usa "Segnala".</li>
+</ul>
+<h2>Sicurezza</h2>
+<p>La pesca vicino all'acqua ha dei rischi. Sei responsabile della tua sicurezza: controlla le condizioni del posto, avvisa qualcuno di dove vai e non fidarti solo dell'app.</p>
+</main>
+<footer><span>Assistenza: <a href="mailto:whli.team@gmail.com">whli.team@gmail.com</a></span><a href="sito.html">← Torna al sito di PescaPoint</a></footer>
+</body>
+</html>
